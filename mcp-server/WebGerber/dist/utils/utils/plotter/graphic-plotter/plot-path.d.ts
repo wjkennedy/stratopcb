@@ -1,0 +1,10 @@
+import { Location, Point } from '../location-store';
+import { Tool } from '../tool-store';
+import * as Tree from '../tree';
+export declare const CW = "cw";
+export declare const CCW = "ccw";
+export type ArcDirection = typeof CW | typeof CCW;
+export declare function plotSegment(location: Location, arcDirection?: ArcDirection, ambiguousArcCenter?: boolean): Tree.PathSegment;
+export declare function plotContour(segments: Tree.PathSegment[]): Tree.ImageGraphicBase | undefined;
+export declare function plotLine(segment: Tree.PathSegment, tool: Tool | undefined, outline?: boolean): Tree.ImageGraphicBase | Tree.ImagePath | undefined;
+export declare function getArcPositions(startPoint: Point, endPoint: Point, centerPoint: Point, arcDirection: ArcDirection): [start: Tree.ArcPosition, end: Tree.ArcPosition, center: Tree.Position];

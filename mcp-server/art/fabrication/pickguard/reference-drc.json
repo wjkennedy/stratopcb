@@ -1,0 +1,920 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-07-20T18:00:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [],
+    "source": "stratocaster-pickguard.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 346.554539,
+                        "y": 509.657212
+                    },
+                    "uuid": "40633b14-af0d-4497-8873-d3de94452138"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 346.214942,
+                        "y": 509.477133
+                    },
+                    "uuid": "f63bfea8-e530-4ac6-a1a5-8844d5412e28"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 347.925786,
+                        "y": 512.691524
+                    },
+                    "uuid": "6952445f-c3fe-4c0e-8c53-201fd303694c"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 347.954928,
+                        "y": 512.37711
+                    },
+                    "uuid": "08a81238-a1b3-431b-99b3-1e7867999213"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 348.241687,
+                        "y": 513.453995
+                    },
+                    "uuid": "d9f3fb7e-d79f-4ef4-bf57-1e252ee1b23f"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 347.954928,
+                        "y": 512.957105
+                    },
+                    "uuid": "67439b25-f123-4445-b365-b1d47e78b338"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 367.664516,
+                        "y": 509.968596
+                    },
+                    "uuid": "4d0a28fc-31f2-4ac8-98cc-8ea904acd9a0"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 367.094775,
+                        "y": 509.477133
+                    },
+                    "uuid": "6ad9e06e-3240-4678-8f2a-7c508f937158"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 367.664516,
+                        "y": 509.968596
+                    },
+                    "uuid": "4d0a28fc-31f2-4ac8-98cc-8ea904acd9a0"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 367.67477,
+                        "y": 509.477133
+                    },
+                    "uuid": "323eb922-4e27-4a53-bdd8-7d34ed777ab6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 367.281257,
+                        "y": 513.348948
+                    },
+                    "uuid": "3149a88e-cbec-443c-9ca0-5f0bf5e3866c"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 367.094775,
+                        "y": 512.957105
+                    },
+                    "uuid": "cfe3668d-45bf-42c4-96dc-f32be9e06831"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 348.845489,
+                        "y": 514.990206
+                    },
+                    "uuid": "33abbf12-8831-4000-aa3e-65b3c4085ff3"
+                },
+                {
+                    "description": "Polygon on B.Silkscreen",
+                    "pos": {
+                        "x": 340.994983,
+                        "y": 514.677091
+                    },
+                    "uuid": "caae2fc8-d020-48bc-a720-4ba22f870cb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH2",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 344.090899
+                    },
+                    "uuid": "0cd9fe5e-5934-4931-b96c-54924e34d102"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH5",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 401.723391
+                    },
+                    "uuid": "1e72ad43-418e-4af4-9e2f-1710c36fa9e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH1",
+                    "pos": {
+                        "x": 297.651637,
+                        "y": 329.199576
+                    },
+                    "uuid": "1f5de704-2372-4231-8403-e5178bcefcb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH18",
+                    "pos": {
+                        "x": 357.579129,
+                        "y": 523.405262
+                    },
+                    "uuid": "20ac0578-caa4-44c3-913d-dc51702cb9f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH10",
+                    "pos": {
+                        "x": 178.712028,
+                        "y": 353.738523
+                    },
+                    "uuid": "2389a595-3275-4105-be86-06c4e4fcf1c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH14",
+                    "pos": {
+                        "x": 370.761546,
+                        "y": 322.815103
+                    },
+                    "uuid": "342c9e91-c160-4f1f-9ba0-2ddb77ae1fc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH13",
+                    "pos": {
+                        "x": 379.135675,
+                        "y": 268.555862
+                    },
+                    "uuid": "3b9b63f2-fd4e-4bbb-a933-d0087d6e1747"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH6",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 451.941466
+                    },
+                    "uuid": "41171681-b06d-4f41-8039-090f341fb62e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH17",
+                    "pos": {
+                        "x": 348.894156,
+                        "y": 460.853222
+                    },
+                    "uuid": "44e483c2-11ac-4311-8249-8fa7faaf1c24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH9",
+                    "pos": {
+                        "x": 199.217471,
+                        "y": 414.014283
+                    },
+                    "uuid": "48bb10bf-7808-4358-a625-834fdced7d15"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH12",
+                    "pos": {
+                        "x": 289.756764,
+                        "y": 303.950584
+                    },
+                    "uuid": "617b4a98-5c9e-410b-acf8-13a96b5f198a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH7",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 451.941466
+                    },
+                    "uuid": "79ce7b15-4157-47ea-8b01-2a3362135484"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH11",
+                    "pos": {
+                        "x": 198.323801,
+                        "y": 303.950584
+                    },
+                    "uuid": "a10d4daa-55d5-40f0-b864-6b915a4ffefb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH15",
+                    "pos": {
+                        "x": 333.933146,
+                        "y": 309.670151
+                    },
+                    "uuid": "b9c87729-9456-416d-8479-1dace1671c49"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH16",
+                    "pos": {
+                        "x": 366.156464,
+                        "y": 280.860364
+                    },
+                    "uuid": "c6e9ee0f-6214-4038-bff4-ad18bd4d07a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH8",
+                    "pos": {
+                        "x": 202.878137,
+                        "y": 505.013169
+                    },
+                    "uuid": "c87d9819-e71b-4bec-a53c-5f5474bd955a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.66024mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH19",
+                    "pos": {
+                        "x": 347.18589,
+                        "y": 371.786167
+                    },
+                    "uuid": "ec7eac2c-29ab-4243-ad34-7e5f073b0f5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH4",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 401.723391
+                    },
+                    "uuid": "eca24f91-4b44-46de-b9cb-e9c5a431415a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH3",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 344.090899
+                    },
+                    "uuid": "f5dbbddb-7f5a-4048-b763-c809f0eaaf40"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH5",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 401.723391
+                    },
+                    "uuid": "8a81c113-1317-4840-b042-d8b96a9c9e89"
+                },
+                {
+                    "description": "NPTH pad of MH5",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 401.723391
+                    },
+                    "uuid": "f2319abc-f676-408d-9f5c-243698ca6c9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH6",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 451.941466
+                    },
+                    "uuid": "944c7e6e-08c1-4cfe-8ca9-c29f1421fae3"
+                },
+                {
+                    "description": "NPTH pad of MH6",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 451.941466
+                    },
+                    "uuid": "ee6d6202-bbcc-4c4d-a09d-a19aebdc3cdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH18",
+                    "pos": {
+                        "x": 357.579129,
+                        "y": 523.405262
+                    },
+                    "uuid": "cef45de2-2d8b-4f54-a270-c1b7dccca7fc"
+                },
+                {
+                    "description": "NPTH pad of MH18",
+                    "pos": {
+                        "x": 357.579129,
+                        "y": 523.405262
+                    },
+                    "uuid": "1b557282-bf89-450a-83e3-eb33718d6b5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH17",
+                    "pos": {
+                        "x": 348.894156,
+                        "y": 460.853222
+                    },
+                    "uuid": "79959ded-10e7-4568-a86d-024a76b4bd55"
+                },
+                {
+                    "description": "NPTH pad of MH17",
+                    "pos": {
+                        "x": 348.894156,
+                        "y": 460.853222
+                    },
+                    "uuid": "5a31bc73-57b1-4fdb-95e1-702802636dde"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH8",
+                    "pos": {
+                        "x": 202.878137,
+                        "y": 505.013169
+                    },
+                    "uuid": "7ecd308c-10b7-415e-b798-1d3640fe1de1"
+                },
+                {
+                    "description": "NPTH pad of MH8",
+                    "pos": {
+                        "x": 202.878137,
+                        "y": 505.013169
+                    },
+                    "uuid": "03be79bc-c040-4223-ab65-e512c8f669d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH2",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 344.090899
+                    },
+                    "uuid": "10fad08c-2dc8-4a90-8df7-7af7fb5c18df"
+                },
+                {
+                    "description": "NPTH pad of MH2",
+                    "pos": {
+                        "x": 285.65951,
+                        "y": 344.090899
+                    },
+                    "uuid": "05e7dad4-a6c7-40a7-8d95-a9613a1e9a7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH1",
+                    "pos": {
+                        "x": 297.651637,
+                        "y": 329.199576
+                    },
+                    "uuid": "6be51bc9-0166-4b9d-8f6c-d77d98659207"
+                },
+                {
+                    "description": "NPTH pad of MH1",
+                    "pos": {
+                        "x": 297.651637,
+                        "y": 329.199576
+                    },
+                    "uuid": "e2b7df0d-3b5f-49b7-adc1-95ff3bf1e604"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH10",
+                    "pos": {
+                        "x": 178.712028,
+                        "y": 353.738523
+                    },
+                    "uuid": "4c9d0527-e3cc-48bb-b44c-2ea46fd283d1"
+                },
+                {
+                    "description": "NPTH pad of MH10",
+                    "pos": {
+                        "x": 178.712028,
+                        "y": 353.738523
+                    },
+                    "uuid": "c009c8c3-ca8e-417b-ac57-93ece5dd92e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH9",
+                    "pos": {
+                        "x": 199.217471,
+                        "y": 414.014283
+                    },
+                    "uuid": "2cd8de54-fc2f-4f9b-ac21-69ba52c1e1b4"
+                },
+                {
+                    "description": "NPTH pad of MH9",
+                    "pos": {
+                        "x": 199.217471,
+                        "y": 414.014283
+                    },
+                    "uuid": "8bb47c55-4e4f-42db-9751-1b517f35e509"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH4",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 401.723391
+                    },
+                    "uuid": "d42fbe87-dcad-4a50-867a-c3c652aa5dc8"
+                },
+                {
+                    "description": "NPTH pad of MH4",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 401.723391
+                    },
+                    "uuid": "90e9bee3-fe67-48bb-b502-535c78ee644d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH12",
+                    "pos": {
+                        "x": 289.756764,
+                        "y": 303.950584
+                    },
+                    "uuid": "e0943e68-0639-41d6-8551-0d23bf068616"
+                },
+                {
+                    "description": "NPTH pad of MH12",
+                    "pos": {
+                        "x": 289.756764,
+                        "y": 303.950584
+                    },
+                    "uuid": "b8245991-756f-49c2-ac55-ffb77091ccad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH7",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 451.941466
+                    },
+                    "uuid": "ab55133a-d5ab-4491-a832-58ce83c6551e"
+                },
+                {
+                    "description": "NPTH pad of MH7",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 451.941466
+                    },
+                    "uuid": "e19e8282-9fba-4ff2-a3eb-e2995ee15f65"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH3",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 344.090899
+                    },
+                    "uuid": "94a7d018-caf5-4982-a563-e46dc433a449"
+                },
+                {
+                    "description": "NPTH pad of MH3",
+                    "pos": {
+                        "x": 208.326015,
+                        "y": 344.090899
+                    },
+                    "uuid": "73a93c13-8ac1-4a40-bd32-189d9800a157"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH11",
+                    "pos": {
+                        "x": 198.323801,
+                        "y": 303.950584
+                    },
+                    "uuid": "e795cd12-f4b1-415f-b746-1562226a4235"
+                },
+                {
+                    "description": "NPTH pad of MH11",
+                    "pos": {
+                        "x": 198.323801,
+                        "y": 303.950584
+                    },
+                    "uuid": "b19bf6ff-55de-4a8a-8ef7-bde87d475a9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH15",
+                    "pos": {
+                        "x": 333.933146,
+                        "y": 309.670151
+                    },
+                    "uuid": "528386b0-155a-4f64-9d2a-33b2a2733adf"
+                },
+                {
+                    "description": "NPTH pad of MH15",
+                    "pos": {
+                        "x": 333.933146,
+                        "y": 309.670151
+                    },
+                    "uuid": "71115805-f0a9-4ff6-a196-9cd3170a6d7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH14",
+                    "pos": {
+                        "x": 370.761546,
+                        "y": 322.815103
+                    },
+                    "uuid": "661eabe1-369c-4923-a874-5b983394c45c"
+                },
+                {
+                    "description": "NPTH pad of MH14",
+                    "pos": {
+                        "x": 370.761546,
+                        "y": 322.815103
+                    },
+                    "uuid": "09b90af8-c6a8-4570-b8f7-170a31292fdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH16",
+                    "pos": {
+                        "x": 366.156464,
+                        "y": 280.860364
+                    },
+                    "uuid": "43b29799-840a-476a-b7c5-5a3784a5ebdd"
+                },
+                {
+                    "description": "NPTH pad of MH16",
+                    "pos": {
+                        "x": 366.156464,
+                        "y": 280.860364
+                    },
+                    "uuid": "512657b9-2fa8-4bab-b0f9-2319e0bd03c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH13",
+                    "pos": {
+                        "x": 379.135675,
+                        "y": 268.555862
+                    },
+                    "uuid": "47cf70db-cf5b-4378-8e23-6240e62f17b6"
+                },
+                {
+                    "description": "NPTH pad of MH13",
+                    "pos": {
+                        "x": 379.135675,
+                        "y": 268.555862
+                    },
+                    "uuid": "1d44f218-ef2a-486e-8dd6-2e432bc16f49"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of MH19",
+                    "pos": {
+                        "x": 347.18589,
+                        "y": 371.786167
+                    },
+                    "uuid": "ff1ae1e1-8d43-4be0-b13b-64e424bb633c"
+                },
+                {
+                    "description": "NPTH pad of MH19",
+                    "pos": {
+                        "x": 347.18589,
+                        "y": 371.786167
+                    },
+                    "uuid": "0283b8c1-f2b9-4e6f-b404-f121307e521b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

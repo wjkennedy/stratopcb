@@ -1,0 +1,103 @@
+{
+  "job_contract": {
+    "job_type": "pcb_art_pickguard",
+    "phase": "passive_fr4_art",
+    "customer_output": "quote_ready_manufacturing_bundle",
+    "instrument": {
+      "family": "S-style",
+      "template_id": "strat_standard_11_hole",
+      "scale_units": "mm",
+      "requires_physical_fit_check": true
+    },
+    "manufacturer": {
+      "name": "JLCPCB",
+      "board_material": "FR4",
+      "solder_mask": "black",
+      "silkscreen": "white",
+      "surface_finish": "lead_free_HASL",
+      "thickness_mm": 1.6,
+      "copper_layers": 2,
+      "notes": [
+        "Passive decorative board, not an electrical circuit",
+        "Preserve visible top-side artwork exactly as represented in Gerbers",
+        "Place manufacturer order number on back side only if required"
+      ]
+    },
+    "art_palette": {
+      "background": "solder_mask_over_fr4",
+      "bright_metal": "exposed_copper_with_surface_finish",
+      "printed_detail": "front_silkscreen",
+      "dark_or_light_variants": "solder_mask_over_copper",
+      "substrate_reveal": "mask_opening_no_copper"
+    },
+    "layer_mapping": {
+      "outline": "Edge.Cuts",
+      "front_print": "F.SilkS",
+      "back_print": "B.SilkS",
+      "exposed_metal": ["F.Cu", "F.Mask"],
+      "masked_metal_tint": ["F.Cu"],
+      "bare_fr4_reveal": ["F.Mask"],
+      "holes_and_cutouts": ["Drill", "Edge.Cuts"]
+    },
+    "checks": {
+      "closed_outline": true,
+      "hole_locations_match_template": true,
+      "pickup_routes_have_corner_radius": true,
+      "silkscreen_minimums_checked": true,
+      "copper_to_edge_checked": true,
+      "mask_opening_minimums_checked": true,
+      "no_unintended_electrical_circuit": true,
+      "gerber_preview_required": true
+    },
+    "exports": {
+      "gerbers": true,
+      "drill_files": true,
+      "kicad_source": true,
+      "preview_images": "svg_or_png",
+      "drc_report": true,
+      "dfm_report": true,
+      "supplier_quote_notes": true
+    }
+  },
+  "supplier_profiles": [
+    {
+      "name": "OSHPark",
+      "best_for": ["purple solder mask", "ENIG gold finish", "premium hobby look"],
+      "default_finish": "ENIG",
+      "default_mask": "purple",
+      "passive_art_note": "Use gold exposed copper as a design feature. Not the low-cost HASL path."
+    },
+    {
+      "name": "JLCPCB",
+      "best_for": ["low-cost iteration", "black solder mask", "red solder mask", "SparkFun-style red/white look", "white silkscreen"],
+      "default_finish": "lead_free_HASL",
+      "default_mask": "green",
+      "order_risks": [
+        "Gerbers control production",
+        "Silkscreen minimums matter",
+        "Slots and cutouts must be on correct outline/mechanical layer",
+        "Order number placement must be controlled"
+      ]
+    },
+    {
+      "name": "PCBWay",
+      "best_for": ["broader solder mask palette", "blue solder mask", "red solder mask", "matte options", "finish variety"],
+      "default_finish": "lead_free_HASL",
+      "palette_note": "Use when the requested art depends on color availability beyond OSHPark/JLC defaults."
+    },
+    {
+      "name": "PCBWay UV Color Printing",
+      "best_for": ["full-color artwork", "photo-like graphics", "multi-color printed pickguards"],
+      "default_finish": "lead_free_HASL",
+      "default_print_finish": "matte_uv_color",
+      "maximum_single_piece_mm": [270, 470],
+      "order_risks": [
+        "Requires selected background solder mask color",
+        "For full-side color print, PCBWay may use white solder mask under the printed side",
+        "Print image and positioning/reference image should be bundled with Gerbers",
+        "Avoid UV print over solder mask openings, SMT pads, and through-hole pads",
+        "Bottom-side color printing should not be mirrored"
+      ]
+    }
+  ]
+}

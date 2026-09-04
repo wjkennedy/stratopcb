@@ -1,0 +1,11 @@
+{
+  "layerCounts": {
+    "B.SilkS": 306
+  },
+  "colorRouting": {
+    "white_or_light": "F.SilkS",
+    "gold_or_copper": "F.Cu",
+    "black_or_dark": "F.Mask",
+    "explicit": "data-kicad-layer or data-layer"
+  }
+}

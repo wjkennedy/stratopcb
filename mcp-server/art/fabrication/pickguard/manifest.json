@@ -1,0 +1,48 @@
+{
+  "sourceBoard": "/Users/wjk/Code/stratopcb/stratocaster-pickguard.kicad_pcb",
+  "generatedAt": "2026-07-20T22:00:03.127130+00:00",
+  "files": [
+    "reference-drc.json",
+    "reference-drc.rpt",
+    "stratocaster-pickguard-B_Cu.gbl",
+    "stratocaster-pickguard-B_Mask.gbs",
+    "stratocaster-pickguard-B_Silkscreen.gbo",
+    "stratocaster-pickguard-Edge_Cuts.gm1",
+    "stratocaster-pickguard-F_Cu.gtl",
+    "stratocaster-pickguard-F_Mask.gts",
+    "stratocaster-pickguard-F_Silkscreen.gto",
+    "stratocaster-pickguard-NPTH.drl",
+    "stratocaster-pickguard-PTH.drl",
+    "stratocaster-pickguard-job.gbrjob"
+  ],
+  "layerCounts": {
+    "B.SilkS": 306
+  },
+  "routeByColor": true,
+  "artSide": "back",
+  "placement": {
+    "x": 172.006333,
+    "y": 262.299107,
+    "width": 215.488279,
+    "fitToBoardOutline": true,
+    "boardOutline": {
+      "x": 172.006333,
+      "y": 262.299107,
+      "width": 215.488279,
+      "height": 270.67907299999996
+    }
+  },
+  "quoteArtifacts": {
+    "kicadProject": "kicad_project/pickguard.kicad_pcb",
+    "sourceArt": "source_art/original_upload.svg",
+    "paletteMap": "source_art/palette_map.json",
+    "dfmReport": "reports/dfm_report.json",
+    "manufacturingRisks": "reports/manufacturing_risks.md",
+    "previews": [
+      "previews/front_preview.svg",
+      "previews/back_preview.svg",
+      "previews/drill_cutout_preview.svg"
+    ]
+  },
+  "reviewRequired": true
+}

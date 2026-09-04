@@ -1,0 +1,179 @@
+** Drc report for stratocaster-pickguard.kicad_pcb **
+** Created on 2026-07-20T18:00:03 **
+** Report includes: Errors, Warnings **
+
+** Found 45 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(346.5545 mm, 509.6572 mm): Segment on Edge.Cuts
+    @(346.2149 mm, 509.4771 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(347.9258 mm, 512.6915 mm): Segment on Edge.Cuts
+    @(347.9549 mm, 512.3771 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(348.2417 mm, 513.4540 mm): Segment on Edge.Cuts
+    @(347.9549 mm, 512.9571 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(367.6645 mm, 509.9686 mm): Segment on Edge.Cuts
+    @(367.0948 mm, 509.4771 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(367.6645 mm, 509.9686 mm): Segment on Edge.Cuts
+    @(367.6748 mm, 509.4771 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(367.2813 mm, 513.3489 mm): Segment on Edge.Cuts
+    @(367.0948 mm, 512.9571 mm): Polygon on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(348.8455 mm, 514.9902 mm): Segment on Edge.Cuts
+    @(340.9950 mm, 514.6771 mm): Polygon on B.Silkscreen
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(285.6595 mm, 344.0909 mm): Footprint MH2
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(285.6595 mm, 401.7234 mm): Footprint MH5
+[lib_footprint_issues]: Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'
+    Local override; warning
+    @(297.6516 mm, 329.1996 mm): Footprint MH1
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(357.5791 mm, 523.4053 mm): Footprint MH18
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(178.7120 mm, 353.7385 mm): Footprint MH10
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(370.7615 mm, 322.8151 mm): Footprint MH14
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(379.1357 mm, 268.5559 mm): Footprint MH13
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(285.6595 mm, 451.9415 mm): Footprint MH6
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(348.8942 mm, 460.8532 mm): Footprint MH17
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(199.2175 mm, 414.0143 mm): Footprint MH9
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(289.7568 mm, 303.9506 mm): Footprint MH12
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(208.3260 mm, 451.9415 mm): Footprint MH7
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(198.3238 mm, 303.9506 mm): Footprint MH11
+[lib_footprint_issues]: Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'
+    Local override; warning
+    @(333.9331 mm, 309.6702 mm): Footprint MH15
+[lib_footprint_issues]: Footprint 'MountingHole_10.8061mm' not found in library 'MountingHole'
+    Local override; warning
+    @(366.1565 mm, 280.8604 mm): Footprint MH16
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(202.8781 mm, 505.0132 mm): Footprint MH8
+[lib_footprint_issues]: Footprint 'MountingHole_4.66024mm' not found in library 'MountingHole'
+    Local override; warning
+    @(347.1859 mm, 371.7862 mm): Footprint MH19
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(208.3260 mm, 401.7234 mm): Footprint MH4
+[lib_footprint_issues]: Footprint 'MountingHole_4.74414mm' not found in library 'MountingHole'
+    Local override; warning
+    @(208.3260 mm, 344.0909 mm): Footprint MH3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(285.6595 mm, 401.7234 mm): Reference field of MH5
+    @(285.6595 mm, 401.7234 mm): NPTH pad of MH5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(285.6595 mm, 451.9415 mm): Reference field of MH6
+    @(285.6595 mm, 451.9415 mm): NPTH pad of MH6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(357.5791 mm, 523.4053 mm): Reference field of MH18
+    @(357.5791 mm, 523.4053 mm): NPTH pad of MH18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(348.8942 mm, 460.8532 mm): Reference field of MH17
+    @(348.8942 mm, 460.8532 mm): NPTH pad of MH17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.8781 mm, 505.0132 mm): Reference field of MH8
+    @(202.8781 mm, 505.0132 mm): NPTH pad of MH8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(285.6595 mm, 344.0909 mm): Reference field of MH2
+    @(285.6595 mm, 344.0909 mm): NPTH pad of MH2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(297.6516 mm, 329.1996 mm): Reference field of MH1
+    @(297.6516 mm, 329.1996 mm): NPTH pad of MH1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(178.7120 mm, 353.7385 mm): Reference field of MH10
+    @(178.7120 mm, 353.7385 mm): NPTH pad of MH10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(199.2175 mm, 414.0143 mm): Reference field of MH9
+    @(199.2175 mm, 414.0143 mm): NPTH pad of MH9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.3260 mm, 401.7234 mm): Reference field of MH4
+    @(208.3260 mm, 401.7234 mm): NPTH pad of MH4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(289.7568 mm, 303.9506 mm): Reference field of MH12
+    @(289.7568 mm, 303.9506 mm): NPTH pad of MH12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.3260 mm, 451.9415 mm): Reference field of MH7
+    @(208.3260 mm, 451.9415 mm): NPTH pad of MH7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.3260 mm, 344.0909 mm): Reference field of MH3
+    @(208.3260 mm, 344.0909 mm): NPTH pad of MH3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.3238 mm, 303.9506 mm): Reference field of MH11
+    @(198.3238 mm, 303.9506 mm): NPTH pad of MH11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(333.9331 mm, 309.6702 mm): Reference field of MH15
+    @(333.9331 mm, 309.6702 mm): NPTH pad of MH15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(370.7615 mm, 322.8151 mm): Reference field of MH14
+    @(370.7615 mm, 322.8151 mm): NPTH pad of MH14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(366.1565 mm, 280.8604 mm): Reference field of MH16
+    @(366.1565 mm, 280.8604 mm): NPTH pad of MH16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(379.1357 mm, 268.5559 mm): Reference field of MH13
+    @(379.1357 mm, 268.5559 mm): NPTH pad of MH13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(347.1859 mm, 371.7862 mm): Reference field of MH19
+    @(347.1859 mm, 371.7862 mm): NPTH pad of MH19
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

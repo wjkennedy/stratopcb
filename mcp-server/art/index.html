@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StratoPCB Art Workspace</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body data-active-pane="viewer">
+    <main class="app-shell">
+      <header class="app-menubar" aria-label="Application menu">
+        <div class="app-identity"><span>StratoPCB</span><span>Art Workbench</span></div>
+        <nav id="menubar" class="menubar" aria-label="Application commands"></nav>
+        <button type="button" class="command-search-button" data-command="special.commandSearch">
+          Commands <kbd>⌘K</kbd>
+        </button>
+      </header>
+      <nav class="workbench-toolbar" aria-label="Workspace tools">
+        <div class="workflow-steps" aria-label="Guided design workflow">
+          <button type="button" data-command="board.selectFrontFace"><span>1</span>Visible face</button>
+          <button type="button" data-command="file.importArtwork"><span>2</span>Import art</button>
+          <button type="button" data-command="window.focusPlacement"><span>3</span>Place</button>
+          <button type="button" data-command="window.focusMaterials"><span>4</span>Materials</button>
+          <button type="button" data-command="inspect.validate"><span>5</span>Validate</button>
+          <button type="button" data-command="fabricate.rebuild"><span>6</span>Fabricate</button>
+        </div>
+        <div class="tool-strip" aria-label="Current tools">
+          <button type="button" data-command="view.svg">Select <kbd>V</kbd></button>
+          <button type="button" data-command="file.importArtwork">Import SVG <kbd>⌘O</kbd></button>
+          <button type="button" data-command="window.focusLayers">Layers</button>
+          <button type="button" data-command="view.gerber">3D <kbd>G</kbd></button>
+        </div>
+      </nav>
+      <aside class="control-rail" aria-label="Contextual properties">
+        <header class="rail-header">
+          <div>
+            <p class="eyebrow">StratoPCB</p>
+            <h1>Properties</h1>
+          </div>
+          <span id="status" class="status-pill">ready</span>
+        </header>
+
+        <section class="flow" aria-label="Quick actions">
+          <button id="loadReference" type="button" class="flow-step" data-command="file.loadReference">
+            <span>1</span>
+            Reference
+          </button>
+          <label class="flow-step file-step" data-command="file.importMask">
+            <span>2</span>
+            Mask
+            <input id="maskFile" type="file" accept=".svg,image/svg+xml" />
+          </label>
+          <label class="flow-step file-step" data-command="file.importArtwork">
+            <span>3</span>
+            Art
+            <input id="artFile" type="file" accept=".svg,image/svg+xml" />
+          </label>
+          <button id="previewSvg" type="button" class="flow-step" data-command="view.svg">
+            <span>4</span>
+            2D Check
+          </button>
+          <button id="previewPcbLayers" type="button" class="flow-step" data-command="board.updatePreview">
+            <span>5</span>
+            Validate
+          </button>
+          <button id="exportFabrication" type="button" class="flow-step" data-command="fabricate.rebuild">
+            <span>6</span>
+            Rebuild
+          </button>
+          <button id="packageJlcpcb" type="button" class="flow-step" data-command="fabricate.packageJlcpcb">
+            <span>7</span>
+            JLCPCB
+          </button>
+        </section>
+
+        <section id="materialsProperties" class="control-section orientation-panel" aria-label="Installed face orientation">
+          <div class="section-title">Installed face</div>
+          <label>
+            Artwork is visible when the board is viewed from
+            <select id="artSide" data-command="board.selectArtSide">
+              <option value="front">Front — F.* layers (recommended)</option>
+              <option value="back">Back — B.* layers</option>
+            </select>
+          </label>
+          <div id="orientationStatus" class="orientation-status"></div>
+          <p class="hint">Front routes print to F.SilkS and decorative copper/mask to F.Cu/F.Mask. Back routes them to B.*. Choose Back only when that face will be visible after installation.</p>
+        </section>
+
+        <section id="artworkProperties" class="control-section">
+          <div class="section-title">Uploaded Artwork</div>
+          <div class="control-grid">
+            <label>
+              Supplier
+              <select id="supplier">
+                <option value="auto">Auto from palette</option>
+                <option value="jlcpcb">JLCPCB</option>
+                <option value="oshpark">OSHPark</option>
+                <option value="pcbway">PCBWay</option>
+                <option value="pcbway_uv">PCBWay UV color</option>
+              </select>
+            </label>
+            <label>
+              Palette action
+              <select id="paletteAction">
+                <option value="convert">Convert colors to PCB layers</option>
+                <option value="preserve">Preserve explicit data-layer values</option>
+              </select>
+            </label>
+            <label>
+              Default layer
+              <select id="uploadedDefaultLayer">
+                <option value="F.SilkS">F.SilkS</option>
+                <option value="B.SilkS">B.SilkS</option>
+                <option value="F.Cu">F.Cu</option>
+                <option value="B.Cu">B.Cu</option>
+                <option value="F.Mask">F.Mask</option>
+                <option value="B.Mask">B.Mask</option>
+              </select>
+            </label>
+            <label>
+              Darkest color
+              <select id="uploadedDarkLayer">
+                <option value="F.Mask">F.Mask</option>
+                <option value="B.Mask">B.Mask</option>
+                <option value="F.Cu">F.Cu</option>
+                <option value="B.Cu">B.Cu</option>
+                <option value="F.SilkS">F.SilkS</option>
+                <option value="B.SilkS">B.SilkS</option>
+              </select>
+            </label>
+          </div>
+          <div id="artStatus" class="system-status">upload an SVG artwork file to classify colors</div>
+          <div class="section-title mapping-title">SVG color mapping</div>
+          <div id="colorMappings" class="color-mappings" aria-live="polite">Import an SVG to map each source color to a PCB treatment.</div>
+          <p class="hint">Map white or transparent-looking source areas to <em>Negative space</em> to reveal the selected solder-mask preview. Drill and via mappings are identified here, but must be created as real board geometry in a later step.</p>
+          <div class="supplier-actions">
+            <button id="packageOshpark" type="button" data-command="fabricate.packageOshpark">OSHPark</button>
+            <button id="packageJlcpcbAlt" type="button" data-command="fabricate.packageJlcpcb">JLCPCB</button>
+            <button id="packagePcbwayAlt" type="button" data-command="fabricate.packagePcbway">PCBWay</button>
+            <button id="packagePcbwayUv" type="button" data-command="fabricate.packagePcbwayUv">PCBWay UV</button>
+          </div>
+        </section>
+
+        <section id="layerProperties" class="palette-panel" aria-label="PCB layer palettes">
+          <div class="section-title">Layer List</div>
+          <div class="layer-palette-grid">
+            <button type="button" class="layer-chip is-active" data-layer-palette="F.SilkS" data-command="board.selectLayer" data-command-args='{"layer":"F.SilkS"}'>
+              <span class="swatch silk-top"></span>
+              <span>Top Silk</span>
+            </button>
+            <button type="button" class="layer-chip" data-layer-palette="B.SilkS" data-command="board.selectLayer" data-command-args='{"layer":"B.SilkS"}'>
+              <span class="swatch silk-bottom"></span>
+              <span>Bottom Silk</span>
+            </button>
+            <button type="button" class="layer-chip" data-layer-palette="F.Cu" data-command="board.selectLayer" data-command-args='{"layer":"F.Cu"}'>
+              <span class="swatch copper-top"></span>
+              <span>Top Copper</span>
+            </button>
+            <button type="button" class="layer-chip" data-layer-palette="B.Cu" data-command="board.selectLayer" data-command-args='{"layer":"B.Cu"}'>
+              <span class="swatch copper-bottom"></span>
+              <span>Bottom Copper</span>
+            </button>
+            <button type="button" class="layer-chip" data-layer-palette="F.Mask" data-command="board.selectLayer" data-command-args='{"layer":"F.Mask"}'>
+              <span class="swatch mask-top"></span>
+              <span>Top Mask</span>
+            </button>
+            <button type="button" class="layer-chip" data-layer-palette="B.Mask" data-command="board.selectLayer" data-command-args='{"layer":"B.Mask"}'>
+              <span class="swatch mask-bottom"></span>
+              <span>Bottom Mask</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="systemProperties" class="control-section">
+          <div class="section-title">System</div>
+          <div id="systemStatus" class="system-status">checking workspace...</div>
+        </section>
+
+        <section id="generatorProperties" class="control-section">
+          <div class="section-title">Generator</div>
+          <div class="control-grid">
+            <label>
+              Target layer
+              <select id="layer">
+                <option value="F.SilkS">F.SilkS</option>
+                <option value="B.SilkS">B.SilkS</option>
+                <option value="F.Cu">F.Cu</option>
+                <option value="B.Cu">B.Cu</option>
+                <option value="F.Mask">F.Mask</option>
+                <option value="B.Mask">B.Mask</option>
+              </select>
+            </label>
+            <label>
+              Art mode
+              <select id="mode">
+                <option value="tile">Tile grid</option>
+                <option value="procedural">Procedural fill</option>
+                <option value="trace">Trace weave</option>
+                <option value="stipple">Stipple field</option>
+              </select>
+            </label>
+            <label>
+              Motif
+              <select id="motif">
+                <option value="diamond">Diamond</option>
+                <option value="hex">Hex</option>
+                <option value="line">Line</option>
+                <option value="wave">Wave</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="control-section compact-ranges">
+          <div class="section-title">Parameters</div>
+          <label class="range-row">
+            <span>Seed</span>
+            <input id="seed" type="range" min="1" max="9999" step="1" value="1024" />
+            <output id="seedReadout"></output>
+          </label>
+          <label class="range-row">
+            <span>Tile</span>
+            <input id="tileSize" type="range" min="4" max="32" step="1" value="12" />
+            <output id="tileSizeReadout"></output>
+          </label>
+          <label class="range-row">
+            <span>Density</span>
+            <input id="density" type="range" min="0.1" max="1" step="0.01" value="0.65" />
+            <output id="densityReadout"></output>
+          </label>
+          <label class="range-row">
+            <span>Stroke</span>
+            <input id="strokeWidth" type="range" min="0.05" max="1.25" step="0.01" value="0.25" />
+            <output id="strokeWidthReadout"></output>
+          </label>
+          <label class="range-row">
+            <span>Jitter</span>
+            <input id="jitter" type="range" min="0" max="1" step="0.01" value="0.25" />
+            <output id="jitterReadout"></output>
+          </label>
+          <label class="range-row">
+            <span>Rotate</span>
+            <input id="rotation" type="range" min="-180" max="180" step="1" value="15" />
+            <output id="rotationReadout"></output>
+          </label>
+        </section>
+
+        <section id="placementProperties" class="control-section">
+          <div class="section-title">Board Space</div>
+          <div class="control-grid">
+            <label>
+              Board W
+              <input id="width" type="number" min="10" step="1" value="160" />
+            </label>
+            <label>
+              Board H
+              <input id="height" type="number" min="10" step="1" value="100" />
+            </label>
+            <label>
+              Art X
+              <input id="artX" type="number" step="0.1" value="0" />
+            </label>
+            <label>
+              Art Y
+              <input id="artY" type="number" step="0.1" value="0" />
+            </label>
+            <label>
+              Art W
+              <input id="artWidth" type="number" min="1" step="0.1" value="160" />
+            </label>
+            <label>
+              Art H
+              <input id="artHeight" type="number" min="1" step="0.1" value="100" />
+            </label>
+            <label>
+              Tile X
+              <input id="tileStepX" type="number" min="1" step="0.1" value="160" />
+            </label>
+            <label>
+              Tile Y
+              <input id="tileStepY" type="number" min="1" step="0.1" value="100" />
+            </label>
+            <label>
+              Foreground
+              <input id="foreground" type="color" value="#f4f1e8" />
+            </label>
+            <label>
+              Solder mask preview
+              <input id="background" type="color" value="#08131d" />
+            </label>
+          </div>
+          <div class="toggle-row">
+            <label><input id="clipToMask" type="checkbox" checked /> Clip to mask</label>
+            <label><input id="fitArtToBoard" type="checkbox" checked /> Fit art</label>
+            <label><input id="tileArtwork" type="checkbox" /> Seamless tile</label>
+            <label><input id="basicBackSide" type="checkbox" /> Back maker mark</label>
+            <label><input id="mirror" type="checkbox" /> Mirror X</label>
+            <label><input id="mirrorY" type="checkbox" /> Mirror Y</label>
+          </div>
+        </section>
+
+        <section class="utility-row">
+          <button id="downloadSvg" type="button" data-command="file.downloadSvg">SVG</button>
+          <button id="packageOshparkAlt" type="button" data-command="fabricate.packageOshpark">OSHPark</button>
+          <button id="packagePcbway" type="button" data-command="fabricate.packagePcbway">PCBWay</button>
+          <button id="packagePcbwayUvAlt" type="button" data-command="fabricate.packagePcbwayUv">UV</button>
+          <button id="copyJson" type="button" data-command="edit.copyPreset">Preset</button>
+          <a class="tool-link" href="./gerber-3d.html">Viewer</a>
+        </section>
+      </aside>
+
+      <section class="preview-deck" aria-label="Pickguard previews">
+        <header class="preview-header">
+          <nav class="workspace-tabs" aria-label="Preview tabs">
+            <button type="button" class="tab-button" data-workspace-tab="svg" data-command="view.svg">2D SVG</button>
+            <button type="button" class="tab-button is-active" data-workspace-tab="viewer" data-command="view.gerber">3D Gerber</button>
+            <button type="button" class="tab-button" data-workspace-tab="preset" data-command="view.preset">Preset JSON</button>
+          </nav>
+          <div class="preview-meta">
+            <span>Outline</span>
+            <span>Drills</span>
+            <span>Silks</span>
+            <span>Copper</span>
+            <span>Masks</span>
+          </div>
+        </header>
+
+        <section class="preview-pane" data-pane="svg">
+          <div class="canvas-shell">
+            <div id="preview" class="preview-stage" aria-label="SVG preview"></div>
+          </div>
+        </section>
+
+        <section class="preview-pane is-active" data-pane="viewer">
+          <div class="canvas-shell viewer-shell">
+            <iframe
+              id="gerberViewer"
+              class="viewer-iframe"
+              title="StratoPCB Gerber 3D Viewer"
+              src="./gerber-3d.html?embedded=1"
+            ></iframe>
+          </div>
+        </section>
+
+        <section class="preview-pane" data-pane="preset">
+          <pre id="presetJson" class="code"></pre>
+        </section>
+      </section>
+    </main>
+    <dialog id="commandPalette" class="command-palette" aria-labelledby="commandPaletteTitle">
+      <form method="dialog" class="command-palette-card">
+        <header><div><p class="eyebrow">Command search</p><h2 id="commandPaletteTitle">Find a command</h2></div><button aria-label="Close command search">×</button></header>
+        <input id="commandSearch" type="search" placeholder="Type a command or shortcut…" autocomplete="off" />
+        <div id="commandResults" class="command-results" role="listbox" aria-label="Available commands"></div>
+      </form>
+    </dialog>
+  </body>
+</html>

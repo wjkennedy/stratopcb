@@ -1,0 +1,6 @@
+import { default as Moo } from 'moo';
+import * as Tokens from './tokens';
+export type Rules = {
+    [t in Tokens.TokenType]: RegExp | string | string[] | Moo.Rule | Moo.Rule[];
+};
+export declare const rules: Rules;

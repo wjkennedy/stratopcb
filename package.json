@@ -1,0 +1,15 @@
+{
+  "name": "stratopcb",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Stratocaster pickguard PCB project with a local KiCad MCP runtime",
+  "scripts": {
+    "install:mcp": "npm --prefix mcp-server install",
+    "build": "npm --prefix mcp-server run build",
+    "start": "node scripts/start.mjs",
+    "start:mcp": "npm --prefix mcp-server run start",
+    "art": "npm --prefix mcp-server run art",
+    "mcp:ipc": "mcp-server/scripts/run-kicad-mcp-ipc.sh",
+    "test": "npm --prefix mcp-server run test"
+  }
+}
